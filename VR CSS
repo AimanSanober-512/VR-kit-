@@ -1,0 +1,24 @@
+
+.main-container {
+    background-color: light-blue;
+}
+
+.img-fir {
+    height: 100px;
+    width: 130px;
+}
+
+.main-heading {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 50px;
+    color: #1f2933;
+    text-align: left;
+}
+
+.first-heading {
+    font-family: "Roboto";
+    font-weight: 60;
+    font-size: 40px;
+    color: #323f4b;
+}
